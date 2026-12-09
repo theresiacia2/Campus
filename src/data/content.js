@@ -1,0 +1,43 @@
+export const getCopy = (lang) => lang === 'id'
+  ? {
+      aboutEyebrow: 'TENTANG KAMPUS',
+      aboutTitle: 'Mengenal lebih dekat',
+      aboutEm: 'President University Pekanbaru',
+      aboutLead: 'PSDKU President University Pekanbaru hadir untuk memperluas kesempatan memperoleh pendidikan tinggi berkualitas bagi masyarakat Pekanbaru dan wilayah sekitarnya.',
+      aboutText: 'Pembentukan kampus ini berawal dari kerja sama antara Yayasan Peputra Manggala Nusantara (YPMN) dan Yayasan Pendidikan President University (YPUP). Perjanjian kerja sama ditandatangani pada 28 November 2022 di Menara Batavia, Jakarta. Kehadiran PSDKU ini menjadi bagian dari upaya memperluas akses pendidikan tinggi di wilayah Pekanbaru.',
+      history: 'Baca sejarah kampus',
+      vision: 'ARAH PENGEMBANGAN',
+      visionTitle: 'Mendorong potensi dan',
+      visionEm: 'kesiapan menghadapi masa depan',
+      visionText: 'Menjadi perguruan tinggi terkemuka dan inovatif, memberikan kontribusi signifikan terhadap pengembangan ilmu pengetahuan, teknologi, dan sumber daya manusia yang beretika, berorientasi global, dan berkomitmen terhadap pembangunan berkelanjutan di Indonesia dan internasional.',
+      visionLink: 'Lihat visi dan misi resmi',
+      programsEyebrow: 'PROGRAM AKADEMIK',
+      programsTitle: 'Pilih bidang yang',
+      programsEm: 'ingin kamu kembangkan.',
+      programsDesc: 'PSDKU President University Pekanbaru memiliki dua program studi pada bidang komputasi. Pelajari fokus masing-masing program melalui informasi resmi.',
+      programs: [
+        ['Sistem Informasi', 'Mempelajari hubungan antara teknologi informasi, proses bisnis, dan kebutuhan organisasi. Bidang ini berfokus pada perancangan serta pengelolaan solusi sistem informasi.', 'Pelajari program'],
+        ['Informatika', 'Mempelajari komputasi dan pengembangan teknologi, termasuk pemrograman, algoritma, rekayasa perangkat lunak, serta penerapan teknologi digital.', 'Pelajari program'],
+      ],
+    }
+  : {
+      aboutEyebrow: 'ABOUT THE CAMPUS',
+      aboutTitle: 'Discover',
+      aboutEm: 'President University Pekanbaru',
+      aboutLead: 'PSDKU President University Pekanbaru aims to expand access to quality higher education for people in Pekanbaru and its surrounding areas.',
+      aboutText: 'The campus was established through cooperation between Yayasan Peputra Manggala Nusantara (YPMN) and Yayasan Pendidikan President University (YPUP). The cooperation agreement was signed on 28 November 2022 in Jakarta as part of the effort to expand higher education access in Pekanbaru.',
+      history: 'Read campus history',
+      vision: 'OUR DIRECTION',
+      visionTitle: 'Developing potential and',
+      visionEm: 'future readiness',
+      visionText: 'To become a leading and innovative higher education institution, contributing significantly to the development of science, technology, and ethical, globally oriented human resources committed to sustainable development in Indonesia and internationally.',
+      visionLink: 'View official vision and mission',
+      programsEyebrow: 'ACADEMIC PROGRAMS',
+      programsTitle: 'Choose the field',
+      programsEm: 'you want to develop.',
+      programsDesc: 'PSDKU President University Pekanbaru offers two study programs in computing. Explore each program through the official information pages.',
+      programs: [
+        ['Information Systems', 'Explore the relationship between information technology, business processes, and organizational needs, with a focus on designing and managing information systems solutions.', 'Explore program'],
+        ['Informatics', 'Study computing and technology development, including programming, algorithms, software engineering, and digital technology applications.', 'Explore program'],
+      ],
+    }
