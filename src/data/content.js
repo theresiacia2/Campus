@@ -28,6 +28,24 @@ export const getCopy = (lang) => lang === 'id'
       ['Nama Pimpinan PSDKU', 'Pimpinan PSDKU'],
       ['Nama Dosen', 'Dosen'],
     ],
+        admissionEyebrow: 'PENDAFTARAN',
+    admissionTitle: 'Mulai perjalananmu',
+    admissionEm: 'bersama kami',
+    admissionDesc: 'Informasi penerimaan mahasiswa baru PSDKU President University Pekanbaru.',
+    admissionRoutesTitle: 'Jalur masuk',
+    admissionRoutes: [
+      ['Jalur Reguler', 'Untuk lulusan SMA/SMK sederajat melalui seleksi penerimaan.'],
+      ['Jalur Prestasi', 'Untuk calon mahasiswa dengan prestasi akademik atau non-akademik.'],
+    ],
+    requirementsTitle: 'Persyaratan pendaftaran',
+    requirements: [
+      'Mengisi formulir pendaftaran',
+      'Fotokopi ijazah atau surat keterangan lulus',
+      'Fotokopi rapor',
+      'Pas foto terbaru',
+    ],
+    scholarshipTitle: 'Beasiswa',
+    scholarshipDesc: 'Tersedia berbagai beasiswa bagi calon mahasiswa. Hubungi pihak kampus untuk informasi terbaru.',
     }
   : {
       aboutEyebrow: 'ABOUT THE CAMPUS',
