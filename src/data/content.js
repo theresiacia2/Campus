@@ -19,6 +19,15 @@ export const getCopy = (lang) => lang === 'id'
         ['Sistem Informasi', 'Mempelajari hubungan antara teknologi informasi, proses bisnis, dan kebutuhan organisasi. Bidang ini berfokus pada perancangan serta pengelolaan solusi sistem informasi.', 'Pelajari program'],
         ['Informatika', 'Mempelajari komputasi dan pengembangan teknologi, termasuk pemrograman, algoritma, rekayasa perangkat lunak, serta penerapan teknologi digital.', 'Pelajari program'],
       ],
+        leadershipEyebrow: 'PIMPINAN',
+    leadershipTitle: 'Dipimpin oleh',
+    leadershipEm: 'tim yang berpengalaman',
+    leadershipDesc: 'Kenali pimpinan dan tenaga pengajar PSDKU President University Pekanbaru.',
+    leaders: [
+      ['Nama Rektor', 'Rektor'],
+      ['Nama Pimpinan PSDKU', 'Pimpinan PSDKU'],
+      ['Nama Dosen', 'Dosen'],
+    ],
     }
   : {
       aboutEyebrow: 'ABOUT THE CAMPUS',
