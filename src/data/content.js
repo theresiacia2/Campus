@@ -49,4 +49,13 @@ export const getCopy = (lang) => lang === 'id'
         ['Information Systems', 'Explore the relationship between information technology, business processes, and organizational needs, with a focus on designing and managing information systems solutions.', 'Explore program'],
         ['Informatics', 'Study computing and technology development, including programming, algorithms, software engineering, and digital technology applications.', 'Explore program'],
       ],
+        leadershipEyebrow: 'LEADERSHIP',
+    leadershipTitle: 'Led by',
+    leadershipEm: 'an experienced team',
+    leadershipDesc: 'Meet the leadership and teaching staff of PSDKU President University Pekanbaru.',
+    leaders: [
+      ['Rector Name', 'Rector'],
+      ['PSDKU Leader Name', 'PSDKU Leader'],
+      ['Lecturer Name', 'Lecturer'],
+    ],
     }
