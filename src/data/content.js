@@ -46,9 +46,20 @@ export const getCopy = (lang) => lang === 'id'
     ],
     scholarshipTitle: 'Beasiswa',
     scholarshipDesc: 'Tersedia berbagai beasiswa bagi calon mahasiswa. Hubungi pihak kampus untuk informasi terbaru.',
-    }
+        tuitionEyebrow: 'BIAYA KULIAH',
+    tuitionTitle: 'Investasi untuk',
+    tuitionEm: 'masa depanmu',
+    tuitionDesc: 'Rincian biaya pendidikan PSDKU President University Pekanbaru.',
+    tuitionFees: [
+      ['Biaya pendaftaran', 'Rp ...'],
+      ['Biaya per semester', 'Rp ...'],
+      ['Beasiswa', 'Rp ...'],
+    ],
+    paymentTitle: 'Informasi pembayaran',
+    paymentDesc: 'Pembayaran dilakukan sesuai jadwal yang ditentukan kampus. Hubungi pihak kampus untuk informasi terbaru.',
+   }
   : {
-      aboutEyebrow: 'ABOUT THE CAMPUS',
+      aboutEyebrow: 'ABOUT THE CAMPUS',E
       aboutTitle: 'Discover',
       aboutEm: 'President University Pekanbaru',
       aboutLead: 'PSDKU President University Pekanbaru aims to expand access to quality higher education for people in Pekanbaru and its surrounding areas.',
@@ -75,5 +86,34 @@ export const getCopy = (lang) => lang === 'id'
       ['Rector Name', 'Rector'],
       ['PSDKU Leader Name', 'PSDKU Leader'],
       ['Lecturer Name', 'Lecturer'],
+      admissionEyebrow: 'ADMISSION',
+    admissionTitle: 'Begin your journey',
+    admissionEm: 'with us',
+    admissionDesc: 'New student admission information for PSDKU President University Pekanbaru.',
+    admissionRoutesTitle: 'Admission paths',
+    admissionRoutes: [
+      ['Regular Path', 'For high school or vocational school graduates through the admission selection.'],
+      ['Achievement Path', 'For applicants with academic or non-academic achievements.'],
+    ],
+    requirementsTitle: 'Registration requirements',
+    requirements: [
+      'Complete the registration form',
+      'Copy of diploma or certificate of graduation',
+      'Copy of report card',
+      'Recent passport photo',
+    ],
+    scholarshipTitle: 'Scholarships',
+    scholarshipDesc: 'Various scholarships are available for applicants. Contact the campus for the latest information.',
+    tuitionEyebrow: 'TUITION FEES',
+    tuitionTitle: 'An investment in',
+    tuitionEm: 'your future',
+    tuitionDesc: 'Tuition and education cost details for PSDKU President University Pekanbaru.',
+    tuitionFees: [
+      ['Registration fee', 'Rp ...'],
+      ['Cost per semester', 'Rp ...'],
+      ['Scholarship', 'Rp ...'],
+    ],
+    paymentTitle: 'Payment information',
+    paymentDesc: 'Payments are made according to the campus schedule. Contact the campus for the latest information.',
     ],
     }
