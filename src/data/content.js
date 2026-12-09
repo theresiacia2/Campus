@@ -59,7 +59,7 @@ export const getCopy = (lang) => lang === 'id'
     paymentDesc: 'Pembayaran dilakukan sesuai jadwal yang ditentukan kampus. Hubungi pihak kampus untuk informasi terbaru.',
    }
   : {
-      aboutEyebrow: 'ABOUT THE CAMPUS',E
+      aboutEyebrow: 'ABOUT THE CAMPUS',
       aboutTitle: 'Discover',
       aboutEm: 'President University Pekanbaru',
       aboutLead: 'PSDKU President University Pekanbaru aims to expand access to quality higher education for people in Pekanbaru and its surrounding areas.',
