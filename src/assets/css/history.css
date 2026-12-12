@@ -1,61 +1,97 @@
-/* Institutional history and student organizations */
+
+/* =====================================================
+   PRESIDENT UNIVERSITY
+   HISTORY SECTION - AINI
+   Brand: Navy, Red, White
+===================================================== */
+
 .aini-history-section {
-  padding: 76px 0 92px;
-  background: #f4f6f8;
+  position: relative;
+  padding: 95px 0 85px;
+  overflow: hidden;
+  background: #f5f7fa;
+  color: #10243d;
 }
 
-.aini-history-intro,
-.aini-org-heading {
+.aini-history-section * {
+  box-sizing: border-box;
+}
+
+/* =====================================================
+   01. HISTORY INTRO
+===================================================== */
+
+.aini-history-intro {
   display: grid;
-  grid-template-columns: minmax(0, 1.05fr) minmax(300px, 0.75fr);
-  gap: clamp(34px, 5vw, 82px);
+  grid-template-columns: minmax(0, 1.1fr) minmax(280px, .9fr);
+  gap: clamp(35px, 6vw, 90px);
   align-items: end;
+  margin-bottom: 48px;
 }
 
-.aini-history-title h2,
-.aini-org-heading h2 {
-  margin: 15px 0 0;
-  color: var(--navy);
-  font: 800 clamp(42px, 4.4vw, 60px) / 1.08 'Manrope', sans-serif;
-  letter-spacing: -0.055em;
+.aini-history-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 13px;
+  color: #b51f32;
+  font: 800 12px 'Manrope', sans-serif;
+  letter-spacing: .18em;
 }
 
-.aini-history-title h2 em,
-.aini-org-heading h2 em {
-  color: var(--red);
-  font: italic 500 1.04em / 1.15 var(--serif);
+.aini-history-eyebrow::before {
+  content: "";
+  width: 42px;
+  height: 3px;
+  background: #b51f32;
 }
 
-.aini-history-summary,
-.aini-org-heading > p {
+.aini-history-title h2 {
+  max-width: 750px;
+  margin: 22px 0 0;
+  color: #10243d;
+  font: 800 clamp(40px, 5vw, 67px)/1.12 'Manrope', sans-serif;
+  letter-spacing: -.055em;
+}
+
+.aini-history-title h2 span {
+  display: block;
+  margin-top: 5px;
+  color: #b51f32;
+}
+
+.aini-history-title-line {
+  width: 75px;
+  height: 4px;
+  margin-top: 27px;
+  background: #b51f32;
+}
+
+.aini-history-summary {
   max-width: 560px;
   margin: 0 0 5px;
-  color: #5f6e82;
-  font-size: 16px;
-  line-height: 1.85;
+  color: #66758a;
+  font: 400 clamp(15px, 1.25vw, 18px)/1.9 'Manrope', sans-serif;
 }
+
+/* =====================================================
+   02. CAMPUS PHOTOGRAPHS
+===================================================== */
 
 .aini-history-campus {
   display: grid;
-  grid-template-columns: minmax(0, 1.25fr) minmax(280px, 0.75fr);
-  gap: 16px;
-  margin-top: 34px;
+  grid-template-columns: 1.2fr .8fr;
+  gap: 22px;
+  margin-bottom: 95px;
 }
 
 .aini-campus-photo {
   position: relative;
-  min-width: 0;
-  height: 300px;
+  height: 350px;
   margin: 0;
   overflow: hidden;
-  background: #dfe5eb;
-}
-
-.aini-campus-photo::after {
-  position: absolute;
-  inset: 35% 0 0;
-  background: linear-gradient(180deg, transparent 0%, #07182be8 100%);
-  content: '';
+  background: #10243d;
+  border-radius: 5px;
+  box-shadow: 0 15px 35px rgba(16, 36, 61, .12);
 }
 
 .aini-campus-photo img {
@@ -63,19 +99,31 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 500ms ease;
+  transition: transform .65s ease;
 }
 
 .aini-campus-photo:hover img {
-  transform: scale(1.035);
+  transform: scale(1.045);
+}
+
+.aini-campus-photo::after {
+  content: "";
+  position: absolute;
+  inset: 35% 0 0;
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    rgba(8, 24, 43, .88)
+  );
+  pointer-events: none;
 }
 
 .aini-campus-photo figcaption {
   position: absolute;
   z-index: 1;
-  right: 26px;
-  bottom: 23px;
-  left: 26px;
+  left: 30px;
+  right: 25px;
+  bottom: 27px;
   display: flex;
   flex-direction: column;
   gap: 5px;
@@ -83,248 +131,437 @@
 }
 
 .aini-campus-photo figcaption span {
-  color: #f0a5ad;
-  font: 700 10px 'Manrope', sans-serif;
-  letter-spacing: 0.17em;
+  color: #f0a0aa;
+  font: 800 10px 'Manrope', sans-serif;
+  letter-spacing: .2em;
 }
 
 .aini-campus-photo figcaption strong {
-  font: 700 21px 'Manrope', sans-serif;
+  font: 800 23px 'Manrope', sans-serif;
 }
 
 .aini-campus-photo figcaption small {
-  color: #e0e7ef;
-  font-size: 13px;
+  color: #dce5ef;
+  font: 500 13px 'Manrope', sans-serif;
 }
 
-/* A set of editorial milestone panels replaces the old single timeline line. */
+/* =====================================================
+   03. CHRONOLOGY HEADING
+===================================================== */
+
 .aini-history-chronology {
-  margin-top: 39px;
+  margin-top: 10px;
 }
 
 .aini-history-chronology-heading {
   display: flex;
-  align-items: end;
+  align-items: flex-end;
   justify-content: space-between;
-  gap: 24px;
-  margin-bottom: 19px;
+  gap: 25px;
+  margin-bottom: 35px;
 }
 
-.aini-history-chronology-heading-copy > span {
-  color: #758298;
-  font: 800 10px 'Manrope', sans-serif;
-  letter-spacing: 0.17em;
+.aini-history-chronology-heading > div:first-child > span {
+  color: #b51f32;
+  font: 800 11px 'Manrope', sans-serif;
+  letter-spacing: .2em;
 }
 
 .aini-history-chronology-heading h3 {
-  margin: 8px 0 0;
-  color: var(--navy);
-  font: 800 clamp(23px, 2.4vw, 31px) / 1.2 'Manrope', sans-serif;
-  letter-spacing: -0.04em;
+  margin: 13px 0 8px;
+  color: #10243d;
+  font: 800 clamp(29px, 3.6vw, 43px)/1.2 'Manrope', sans-serif;
+  letter-spacing: -.045em;
+}
+
+.aini-history-chronology-heading p {
+  margin: 0;
+  color: #718096;
+  font-size: 14px;
+  line-height: 1.7;
 }
 
 .aini-history-range {
   display: inline-flex;
+  flex-shrink: 0;
   align-items: center;
-  gap: 10px;
-  flex: 0 0 auto;
-  min-height: 37px;
-  padding: 0 15px;
-  border: 1px solid #cbd3de;
-  border-radius: 3px;
-  color: #53647b;
-  font: 700 11px 'Manrope', sans-serif;
-  letter-spacing: 0.08em;
+  gap: 13px;
+  padding: 15px 20px;
+  border: 1px solid #d3dbe5;
+  border-radius: 5px;
+  background: #fff;
+  color: #10243d;
+  font: 800 13px 'Manrope', sans-serif;
+  letter-spacing: .08em;
 }
 
 .aini-history-range i {
-  display: block;
-  width: 19px;
-  height: 1px;
-  background: var(--red);
+  width: 28px;
+  height: 2px;
+  background: #b51f32;
 }
 
-.aini-history-track {
+/* =====================================================
+   04. HISTORICAL GALLERY
+===================================================== */
+
+.aini-history-gallery {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  align-items: stretch;
-  gap: 14px;
-  padding: 0 0 20px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
 }
 
-.aini-history-event {
+.aini-history-story {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  min-width: 0;
+  min-height: 330px;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #e0e5ec;
+  border-radius: 7px;
+  box-shadow: 0 10px 30px rgba(16, 36, 61, .055);
+  animation: ainiHistoryEnter .7s ease both;
+  animation-delay: calc(var(--story-index, 0) * .12s);
+  transition:
+    transform .35s ease,
+    box-shadow .35s ease;
+}
+
+.aini-history-story:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(16, 36, 61, .12);
+}
+
+/* Historical images */
+
+.aini-history-story-media {
+  position: relative;
+  min-width: 0;
+  min-height: 330px;
+  margin: 0;
+  overflow: hidden;
+  background: #10243d;
+}
+
+.aini-history-story-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 330px;
+  object-fit: cover;
+  transition: transform .65s ease;
+}
+
+.aini-history-story:hover .aini-history-story-media img {
+  transform: scale(1.06);
+}
+
+.aini-history-photo-year {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  z-index: 2;
+  padding: 9px 13px;
+  border-radius: 3px;
+  background: #b51f32;
+  color: #fff;
+  font: 800 13px 'Manrope', sans-serif;
+  letter-spacing: .04em;
+}
+
+.aini-history-story-media figcaption {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  padding: 40px 17px 17px;
+  color: #fff;
+  font: 700 11px/1.6 'Manrope', sans-serif;
+  background: linear-gradient(
+    transparent,
+    rgba(8, 24, 43, .9)
+  );
+}
+
+/* =====================================================
+   05. 2022 DOCUMENT VISUAL
+===================================================== */
+
+.aini-history-document-media {
   position: relative;
   display: flex;
-  min-width: 0;
-  min-height: 250px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 330px;
+  padding: 25px;
+  overflow: hidden;
+  color: #fff;
+  text-align: center;
+  background:
+    radial-gradient(
+      circle at 90% 10%,
+      rgba(181, 31, 50, .3),
+      transparent 40%
+    ),
+    linear-gradient(145deg, #10243d, #1b3858);
+}
+
+.aini-history-document-media::before {
+  content: "";
+  position: absolute;
+  width: 240px;
+  height: 240px;
+  border: 1px solid #ffffff25;
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 30px #ffffff08,
+    0 0 0 65px #ffffff05;
+  animation: ainiDocumentOrbit 35s linear infinite;
+}
+
+.aini-history-document-label {
+  position: relative;
+  color: #efa0aa;
+  font: 800 10px 'Manrope', sans-serif;
+  letter-spacing: .2em;
+}
+
+.aini-history-document-media strong {
+  position: relative;
+  margin-top: 17px;
+  color: #fff;
+  font: 800 clamp(65px, 7vw, 90px)/1 'Manrope', sans-serif;
+  letter-spacing: -.07em;
+}
+
+.aini-history-document-month {
+  position: relative;
+  margin-top: 9px;
+  color: #fff;
+  font: 800 12px 'Manrope', sans-serif;
+  letter-spacing: .13em;
+}
+
+.aini-history-document-divider {
+  position: relative;
+  width: 55px;
+  height: 3px;
+  margin: 22px 0;
+  background: #b51f32;
+}
+
+.aini-history-document-parties {
+  position: relative;
+  color: #e6edf5;
+  font: 800 18px 'Manrope', sans-serif;
+}
+
+.aini-history-document-parties i {
+  padding: 0 8px;
+  color: #efa0aa;
+  font-style: normal;
+}
+
+.aini-history-document-media small {
+  position: relative;
+  margin-top: 12px;
+  color: #aebdce;
+  font: 600 9px 'Manrope', sans-serif;
+  letter-spacing: .12em;
+}
+
+/* =====================================================
+   06. HISTORY STORY CONTENT
+===================================================== */
+
+.aini-history-story-body {
+  display: flex;
   flex-direction: column;
   align-items: flex-start;
-  padding: 23px 20px 21px;
-  overflow: hidden;
-  border-top: 4px solid var(--red);
-  background: #fff;
-  box-shadow: 0 9px 24px rgba(16, 35, 61, 0.055);
-  transition: transform 220ms ease, box-shadow 220ms ease;
+  justify-content: center;
+  min-width: 0;
+  padding: clamp(22px, 2.5vw, 32px);
 }
 
-.aini-history-event::after {
-  position: absolute;
-  top: -42px;
-  right: -42px;
-  width: 112px;
-  height: 112px;
-  border: 1px solid rgba(181, 31, 50, 0.12);
-  border-radius: 50%;
-  box-shadow: 0 0 0 14px rgba(181, 31, 50, 0.035);
-  content: '';
-  pointer-events: none;
+.aini-history-story-eyebrow {
+  display: inline-block;
+  margin-bottom: 14px;
+  color: #b51f32;
+  font: 800 10px 'Manrope', sans-serif;
+  letter-spacing: .16em;
+  line-height: 1.5;
 }
 
-.aini-history-event:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 17px 32px rgba(16, 35, 61, 0.12);
+.aini-history-story-body h4 {
+  margin: 0 0 15px;
+  color: #10243d;
+  font: 800 clamp(20px, 1.8vw, 25px)/1.35 'Manrope', sans-serif;
+  letter-spacing: -.035em;
 }
 
-.aini-history-event:nth-child(2),
-.aini-history-event:nth-child(4) {
-  margin-top: 22px;
-  border-top-color: #71849a;
-  background: #e9edf2;
-}
-
-.aini-history-event:nth-child(3) {
-  background: #f8edef;
-}
-
-.aini-history-event:nth-child(5) {
-  border-top-color: #f0a0aa;
-  background: #10243d;
-  color: #fff;
-}
-
-.aini-history-event:nth-child(5)::after {
-  border-color: rgba(255, 255, 255, 0.16);
-  box-shadow: 0 0 0 14px rgba(255, 255, 255, 0.035);
-}
-
-.aini-history-year {
-  position: relative;
-  z-index: 1;
-  display: block;
-  margin-bottom: 18px;
-  color: var(--red);
-  font: 800 clamp(34px, 3vw, 44px) / 1 'Manrope', sans-serif;
-  letter-spacing: -0.065em;
-}
-
-.aini-history-event:nth-child(5) .aini-history-year {
-  color: #f0a0aa;
-}
-
-.aini-history-event h3 {
-  position: relative;
-  z-index: 1;
-  margin: 0 0 10px;
-  color: var(--navy);
-  font: 800 16px / 1.4 'Manrope', sans-serif;
-}
-
-.aini-history-event:nth-child(5) h3 {
-  color: #fff;
-}
-
-.aini-history-event p {
-  position: relative;
-  z-index: 1;
+.aini-history-story-body p {
   margin: 0;
-  color: #627187;
-  font-size: 14px;
-  line-height: 1.75;
+  color: #65758a;
+  font: 400 13px/1.85 'Manrope', sans-serif;
 }
 
-.aini-history-event:nth-child(5) p {
-  color: #d5dfeb;
+.aini-history-story-body small {
+  display: block;
+  margin-top: 12px;
+  color: #8b96a5;
+  font: 400 10px/1.65 'Manrope', sans-serif;
 }
+
+.aini-history-story-body a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 20px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid #b51f32;
+  color: #b51f32;
+  font: 800 11px 'Manrope', sans-serif;
+  text-decoration: none;
+  transition: gap .25s ease;
+}
+
+.aini-history-story-body a:hover {
+  gap: 15px;
+}
+
+/* =====================================================
+   07. HISTORY SOURCE LINKS
+===================================================== */
 
 .aini-history-sources {
   display: flex;
   flex-wrap: wrap;
-  gap: 12px;
-  margin-top: 10px;
+  gap: 15px 28px;
+  margin-top: 27px;
+  padding-bottom: 75px;
+  border-bottom: 1px solid #dce2e9;
 }
 
 .aini-history-sources a {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  gap: 10px;
-  min-height: 42px;
-  padding: 0 18px;
-  border: 1px solid #b51f3255;
-  border-radius: 999px;
-  color: var(--red);
+  gap: 8px;
+  color: #10243d;
   font: 700 12px 'Manrope', sans-serif;
   text-decoration: none;
-  transition: background 180ms ease, color 180ms ease, transform 180ms ease;
+  transition: color .25s ease;
+}
+
+.aini-history-sources a span {
+  color: #b51f32;
 }
 
 .aini-history-sources a:hover {
-  background: var(--red);
-  color: #fff;
-  transform: translateY(-2px);
+  color: #b51f32;
 }
 
-/* Student organizations */
+/* =====================================================
+   08. STUDENT ORGANIZATIONS
+===================================================== */
+
 .aini-student-org {
-  margin-top: 76px;
-  padding: clamp(34px, 4.5vw, 60px);
+  position: relative;
+  margin-top: 75px;
+  padding: clamp(35px, 5vw, 65px);
+  overflow: hidden;
   background: #10243d;
   color: #fff;
 }
 
+.aini-student-org::after {
+  content: "";
+  position: absolute;
+  top: -220px;
+  right: -150px;
+  width: 430px;
+  height: 430px;
+  border: 1px solid #ffffff15;
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 35px #ffffff06,
+    0 0 0 75px #ffffff04;
+  pointer-events: none;
+}
+
 .aini-org-heading {
-  align-items: end;
-  margin-bottom: 36px;
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  gap: 40px;
+  align-items: center;
+  margin-bottom: 42px;
 }
 
 .aini-org-eyebrow {
-  color: #efaab1;
-  font: 700 11px 'Manrope', sans-serif;
-  letter-spacing: 0.18em;
+  color: #b51f32;
+  font: 800 11px 'Manrope', sans-serif;
+  letter-spacing: .2em;
 }
 
 .aini-org-heading h2 {
+  margin: 17px 0 0;
   color: #fff;
+  font: 800 clamp(36px, 4vw, 56px)/1.15 'Manrope', sans-serif;
+  letter-spacing: -.05em;
 }
 
 .aini-org-heading h2 em {
-  color: #efaab1;
+  display: block;
+  margin-top: 3px;
+  color: #b51f32;
+  font-style: normal;
 }
 
 .aini-org-heading > p {
-  color: #d1dce8;
+  max-width: 520px;
+  margin: 0;
+  color: #d0dbe7;
+  font: 400 15px/1.9 'Manrope', sans-serif;
 }
 
+/* Organization cards */
+
 .aini-org-grid {
+  position: relative;
+  z-index: 1;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 18px;
+  gap: 22px;
 }
 
 .aini-org-card {
   display: grid;
-  grid-template-columns: 94px minmax(0, 1fr);
-  gap: 22px;
-  align-items: start;
-  padding: 25px;
-  border: 1px solid #ffffff30;
-  background: #ffffff0b;
+  grid-template-columns: 125px minmax(0, 1fr);
+  align-items: center;
+  gap: 25px;
+  min-width: 0;
+  padding: 30px;
+  border: 1px solid #ffffff2a;
+  background: rgba(255,255,255,.055);
+  transition:
+    transform .3s ease,
+    background .3s ease,
+    border-color .3s ease;
+}
+
+.aini-org-card:hover {
+  transform: translateY(-5px);
+  border-color: #b51f3280;
+  background: rgba(255,255,255,.09);
 }
 
 .aini-org-logo {
   display: grid;
-  width: 94px;
-  height: 94px;
+  width: 115px;
+  height: 115px;
   place-items: center;
   overflow: hidden;
   border-radius: 50%;
@@ -333,207 +570,265 @@
 
 .aini-org-logo img {
   display: block;
-  width: 100%;
-  height: 100%;
+  width: 88%;
+  height: 88%;
   object-fit: contain;
 }
 
+.aini-org-content {
+  min-width: 0;
+}
+
 .aini-org-content > span {
-  color: #f1a6ad;
-  font: 700 11px 'Manrope', sans-serif;
-  letter-spacing: 0.15em;
+  color: #d95363;
+  font: 800 12px 'Manrope', sans-serif;
+  letter-spacing: .14em;
 }
 
 .aini-org-content h3 {
-  margin: 8px 0 10px;
+  margin: 13px 0 12px;
   color: #fff;
-  font: 700 16px / 1.45 'Manrope', sans-serif;
+  font: 800 17px/1.5 'Manrope', sans-serif;
 }
 
 .aini-org-content p {
-  margin: 0 0 18px;
-  color: #d5dfe9;
-  font-size: 14px;
-  line-height: 1.75;
+  margin: 0;
+  color: #cbd6e3;
+  font: 400 13px/1.85 'Manrope', sans-serif;
 }
 
 .aini-org-content a {
   display: inline-flex;
   align-items: center;
-  gap: 9px;
-  min-height: 38px;
-  padding: 0 15px;
-  border: 1px solid #ffffff70;
-  border-radius: 999px;
+  gap: 10px;
+  margin-top: 20px;
+  padding: 12px 18px;
+  border: 1px solid #ffffff55;
+  border-radius: 40px;
   color: #fff;
   font: 700 11px 'Manrope', sans-serif;
   text-decoration: none;
-  transition: background 180ms ease, color 180ms ease;
+  transition: .3s ease;
 }
 
 .aini-org-content a:hover {
-  background: #fff;
-  color: var(--navy);
+  border-color: #b51f32;
+  background: #b51f32;
+  transform: translateY(-2px);
 }
 
 .aini-org-note {
-  margin: 22px 0 0;
-  color: #c3d0de;
-  font-size: 12px;
-  line-height: 1.7;
+  position: relative;
+  z-index: 1;
+  margin: 25px 0 0;
+  color: #aebdce;
+  font: 400 12px/1.8 'Manrope', sans-serif;
 }
 
-@media (max-width: 1100px) {
-  .aini-history-track {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+/* =====================================================
+   09. ANIMATIONS
+===================================================== */
+
+@keyframes ainiHistoryEnter {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
   }
 
-  .aini-history-event:nth-child(2),
-  .aini-history-event:nth-child(4) {
-    margin-top: 0;
-  }
-
-  .aini-history-event:nth-child(3) {
-    background: #f8edef;
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }
 
-@media (max-width: 820px) {
-  .aini-history-section {
-    padding: 66px 0 76px;
+@keyframes ainiDocumentOrbit {
+  to {
+    transform: rotate(360deg);
   }
+}
 
-  .aini-history-intro,
-  .aini-org-heading {
+/* =====================================================
+   10. TABLET
+===================================================== */
+
+@media (max-width: 1000px) {
+  .aini-history-intro {
     grid-template-columns: 1fr;
-    gap: 18px;
+    gap: 22px;
+  }
+
+  .aini-history-summary {
+    max-width: 760px;
   }
 
   .aini-history-campus {
     grid-template-columns: 1fr 1fr;
+    margin-bottom: 70px;
   }
 
-  .aini-campus-photo {
-    height: 245px;
-  }
-
-  .aini-history-track {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .aini-history-event {
-    min-height: 225px;
-  }
-
-  .aini-org-grid {
+  .aini-history-story {
     grid-template-columns: 1fr;
   }
 
-  .aini-student-org {
-    margin-top: 58px;
+  .aini-history-story-media,
+  .aini-history-story-media img {
+    height: 245px;
+    min-height: 245px;
+  }
+
+  .aini-history-document-media {
+    min-height: 245px;
+  }
+
+  .aini-history-story-body {
+    padding: 27px;
+  }
+
+  .aini-org-heading {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .aini-org-card {
+    grid-template-columns: 95px minmax(0, 1fr);
+    gap: 18px;
+    padding: 23px;
+  }
+
+  .aini-org-logo {
+    width: 90px;
+    height: 90px;
   }
 }
 
-@media (max-width: 560px) {
+/* =====================================================
+   11. MOBILE
+===================================================== */
+
+@media (max-width: 600px) {
   .aini-history-section {
-    padding: 54px 0 62px;
+    padding: 62px 0 55px;
   }
 
-  .aini-history-title h2,
-  .aini-org-heading h2 {
-    font-size: clamp(36px, 9vw, 44px);
+  .aini-history-intro {
+    gap: 19px;
+    margin-bottom: 30px;
   }
 
-  .aini-history-summary,
-  .aini-org-heading > p {
+  .aini-history-title h2 {
+    font-size: clamp(36px, 9vw, 46px);
+  }
+
+  .aini-history-summary {
     font-size: 14px;
+    line-height: 1.8;
   }
 
   .aini-history-campus {
     grid-template-columns: 1fr;
-    gap: 12px;
-    margin-top: 26px;
+    gap: 15px;
+    margin-bottom: 65px;
   }
 
   .aini-campus-photo {
-    height: 210px;
+    height: 240px;
   }
 
   .aini-campus-photo figcaption {
-    right: 18px;
-    bottom: 17px;
-    left: 18px;
+    left: 20px;
+    bottom: 20px;
   }
 
-  .aini-history-chronology {
-    margin-top: 34px;
+  .aini-campus-photo figcaption strong {
+    font-size: 19px;
   }
 
   .aini-history-chronology-heading {
-    align-items: flex-start;
     flex-direction: column;
-    gap: 12px;
-    margin-bottom: 16px;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 25px;
   }
 
   .aini-history-chronology-heading h3 {
-    font-size: 23px;
+    font-size: 29px;
   }
 
   .aini-history-range {
-    min-height: 32px;
-    font-size: 10px;
+    padding: 11px 15px;
   }
 
-  .aini-history-track {
+  .aini-history-gallery {
     grid-template-columns: 1fr;
-    gap: 12px;
-    padding-bottom: 0;
+    gap: 19px;
   }
 
-  .aini-history-event {
-    min-height: 0;
-    padding: 21px 20px;
+  .aini-history-story {
+    grid-template-columns: 1fr;
+    min-height: auto;
+    border-radius: 6px;
   }
 
-  .aini-history-year {
-    margin-bottom: 12px;
-    font-size: 35px;
+  .aini-history-story-media,
+  .aini-history-story-media img {
+    height: 235px;
+    min-height: 235px;
   }
 
-  .aini-history-event h3 {
-    font-size: 16px;
+  .aini-history-document-media {
+    min-height: 225px;
   }
 
-  .aini-history-event p {
-    font-size: 14px;
+  .aini-history-story-body {
+    padding: 25px 22px;
+  }
+
+  .aini-history-story-body h4 {
+    font-size: 22px;
+  }
+
+  .aini-history-story-body p {
+    font-size: 13px;
   }
 
   .aini-history-sources {
-    gap: 9px;
-    margin-top: 16px;
-  }
-
-  .aini-history-sources a {
-    min-height: 39px;
-    padding: 0 13px;
-    font-size: 10px;
+    flex-direction: column;
+    gap: 15px;
+    padding-bottom: 50px;
   }
 
   .aini-student-org {
     margin-top: 50px;
-    padding: 27px 20px;
+    padding: 30px 20px;
+  }
+
+  .aini-org-heading {
+    gap: 17px;
+    margin-bottom: 28px;
+  }
+
+  .aini-org-heading h2 {
+    font-size: 34px;
+  }
+
+  .aini-org-heading > p {
+    font-size: 13px;
+  }
+
+  .aini-org-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
   }
 
   .aini-org-card {
-    grid-template-columns: 62px minmax(0, 1fr);
-    gap: 14px;
-    padding: 17px 14px;
+    grid-template-columns: 75px minmax(0, 1fr);
+    gap: 15px;
+    padding: 20px 15px;
   }
 
   .aini-org-logo {
-    width: 62px;
-    height: 62px;
+    width: 72px;
+    height: 72px;
   }
 
   .aini-org-content h3 {
@@ -541,6 +836,380 @@
   }
 
   .aini-org-content p {
+    font-size: 12px;
+  }
+
+  .aini-org-content a {
+    padding: 10px 13px;
+    font-size: 10px;
+  }
+
+  .aini-org-note {
+    font-size: 11px;
+  }
+}
+
+/* =====================================================
+   12. SMALL MOBILE
+===================================================== */
+
+@media (max-width: 380px) {
+  .aini-history-title h2 {
+    font-size: 34px;
+  }
+
+  .aini-history-story-body {
+    padding: 21px 17px;
+  }
+
+  .aini-org-card {
+    grid-template-columns: 1fr;
+    justify-items: start;
+  }
+
+  .aini-org-logo {
+    width: 78px;
+    height: 78px;
+  }
+}
+
+/* =====================================================
+   13. ACCESSIBILITY
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .aini-history-story,
+  .aini-history-document-media::before {
+    animation: none !important;
+  }
+
+  .aini-history-story,
+  .aini-history-story-media img,
+  .aini-campus-photo img,
+  .aini-org-card,
+  .aini-org-content a {
+    transition: none !important;
+  }
+}
+
+/* ================================================
+   AINI - STUDENT ORGANIZATION REDESIGN
+   PRESIDENT UNIVERSITY
+================================================ */
+
+.aini-history-section .aini-student-org {
+  position: relative;
+  isolation: isolate;
+  margin-top: 75px;
+  padding: clamp(35px, 5vw, 65px);
+  overflow: hidden;
+  background: #10243d;
+  border-radius: 8px;
+  color: #fff;
+}
+
+/* Background decoration */
+
+.aini-history-section .aini-student-org::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: -190px;
+  right: -120px;
+  width: 380px;
+  height: 380px;
+  border: 1px solid #ffffff18;
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 35px #ffffff07,
+    0 0 0 70px #ffffff04;
+  pointer-events: none;
+}
+
+/* Heading */
+
+.aini-history-section .aini-org-heading {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  align-items: end;
+  gap: 45px;
+  margin-bottom: 42px;
+}
+
+.aini-history-section .aini-org-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: #e34b5c;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .17em;
+}
+
+.aini-history-section .aini-org-eyebrow::before {
+  content: "";
+  width: 35px;
+  height: 3px;
+  background: #b51f32;
+}
+
+.aini-history-section .aini-org-heading h2 {
+  max-width: 650px;
+  margin: 18px 0 0;
+  color: #fff;
+  font: 800 clamp(34px, 3.8vw, 53px)/1.16 'Manrope', sans-serif;
+  letter-spacing: -.045em;
+}
+
+.aini-history-section .aini-org-heading h2 em {
+  display: block;
+  margin-top: 3px;
+  color: #d83b4d;
+  font-style: normal;
+}
+
+.aini-history-section .aini-org-heading > p {
+  max-width: 490px;
+  margin: 0 0 5px;
+  color: #cbd6e3;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* Organization grid */
+
+.aini-history-section .aini-org-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+/* Cards */
+
+.aini-history-section .aini-org-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr);
+  align-items: center;
+  gap: 27px;
+  min-width: 0;
+  min-height: 260px;
+  padding: 32px;
+  overflow: hidden;
+
+  background: #fff;
+  border: 1px solid #e3e8ef;
+  border-top: 4px solid #b51f32;
+  border-radius: 7px;
+
+  box-shadow: 0 12px 30px #00000012;
+
+  transition:
+    transform .35s ease,
+    box-shadow .35s ease;
+}
+
+.aini-history-section .aini-org-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 22px 42px #00000025;
+}
+
+/* Logo */
+
+.aini-history-section .aini-org-logo {
+  position: relative;
+  display: grid;
+  width: 108px;
+  height: 108px;
+  flex-shrink: 0;
+  place-items: center;
+  overflow: hidden;
+  border: 1px solid #e5e9ef;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 5px 18px #10243d12;
+}
+
+.aini-history-section .aini-org-logo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transform: scale(1.08);
+  transition: transform .4s ease;
+}
+
+.aini-history-section .aini-org-card:hover .aini-org-logo img {
+  transform: scale(1.15);
+}
+
+/* Content */
+
+.aini-history-section .aini-org-content {
+  min-width: 0;
+}
+
+.aini-history-section .aini-org-content > span {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: #b51f32;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .15em;
+}
+
+.aini-history-section .aini-org-content h3 {
+  margin: 0 0 12px;
+  color: #10243d;
+  font: 800 17px/1.5 'Manrope', sans-serif;
+  letter-spacing: -.025em;
+}
+
+.aini-history-section .aini-org-content p {
+  margin: 0;
+  color: #68778b;
+  font-size: 13px;
+  line-height: 1.85;
+}
+
+/* Instagram button */
+
+.aini-history-section .aini-org-content a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 43px;
+  margin-top: 20px;
+  padding: 0 19px;
+
+  background: #b51f32;
+  border: 1px solid #b51f32;
+  border-radius: 4px;
+
+  color: #fff;
+  font: 700 11px 'Manrope', sans-serif;
+  text-decoration: none;
+
+  transition: .3s ease;
+}
+
+.aini-history-section .aini-org-content a:hover {
+  background: #10243d;
+  border-color: #10243d;
+  transform: translateY(-3px);
+}
+
+/* Note */
+
+.aini-history-section .aini-org-note {
+  margin: 25px 0 0;
+  color: #b8c6d6;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* ================================================
+   TABLET
+================================================ */
+
+@media (max-width: 1000px) {
+  .aini-history-section .aini-org-heading {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .aini-history-section .aini-org-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .aini-history-section .aini-org-card {
+    min-height: 225px;
+  }
+}
+
+/* ================================================
+   MOBILE
+================================================ */
+
+@media (max-width: 600px) {
+  .aini-history-section .aini-student-org {
+    margin-top: 50px;
+    padding: 28px 19px;
+    border-radius: 6px;
+  }
+
+  .aini-history-section .aini-org-heading {
+    gap: 15px;
+    margin-bottom: 27px;
+  }
+
+  .aini-history-section .aini-org-heading h2 {
+    font-size: clamp(31px, 8vw, 38px);
+  }
+
+  .aini-history-section .aini-org-heading > p {
     font-size: 13px;
+  }
+
+  .aini-history-section .aini-org-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .aini-history-section .aini-org-card {
+    grid-template-columns: 78px minmax(0, 1fr);
+    gap: 17px;
+    min-height: 0;
+    padding: 22px 16px;
+  }
+
+  .aini-history-section .aini-org-logo {
+    width: 76px;
+    height: 76px;
+  }
+
+  .aini-history-section .aini-org-content > span {
+    font-size: 11px;
+  }
+
+  .aini-history-section .aini-org-content h3 {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .aini-history-section .aini-org-content p {
+    font-size: 12px;
+  }
+
+  .aini-history-section .aini-org-content a {
+    min-height: 39px;
+    margin-top: 14px;
+    padding: 0 13px;
+    font-size: 10px;
+  }
+}
+
+/* Small mobile */
+
+@media (max-width: 360px) {
+  .aini-history-section .aini-org-card {
+    grid-template-columns: 1fr;
+    justify-items: start;
+  }
+
+  .aini-history-section .aini-org-logo {
+    width: 82px;
+    height: 82px;
+  }
+}
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .aini-history-section .aini-org-card,
+  .aini-history-section .aini-org-logo img,
+  .aini-history-section .aini-org-content a {
+    transition: none !important;
   }
 }
