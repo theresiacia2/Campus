@@ -208,7 +208,7 @@ export const getLecturers = ((lang) => [
     { name: 'Jumerly Ariati, S.Pd., M.Pd.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/logo-president-university.png' },
   { name: 'Rizky Yurdan, S.Kom., M.Kom.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/images/rizky-yurdan.jpg' },
   { name: 'Tasnim Bilal, S.Si., M.Sc.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/logo-president-university.png' },
-  { name: 'Ryan B. Estilomo, B.A., M.A.T., Ph.D.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/logo-president-university.png' },
+  { name: 'Ryan B. Estilomo, B.A., M.A.T., Ph.D.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/images/ryan-estilomo.jpg' },
   { name: 'Diki Arisandi, S.Kom., M.Kom.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/logo-president-university.png' },
   { name: 'Hanif Fajri, S.Kom., M.Kom.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/logo-president-university.png' },
   { name: 'Abdul Ghofir', role: lang === 'id' ? 'Dosen Informatika' : 'Informatics Lecturer', image: '/logo-president-university.png' },
