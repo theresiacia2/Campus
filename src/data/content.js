@@ -205,6 +205,12 @@ export const getCampusLeaders = ((lang) => [
 export const getLecturers = ((lang) => [
   // Foto selain Shella sengaja memakai logo kampus sebagai tempat foto sementara.
   // Ganti file gambar saat foto dosen resmi sudah tersedia.
+    { name: 'Jumerly Ariati, S.Pd., M.Pd.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/logo-president-university.png' },
+  { name: 'Rizky Yurdan, S.Kom., M.Kom.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/images/rizky-yurdan.jpg' },
+  { name: 'Tasnim Bilal, S.Si., M.Sc.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/logo-president-university.png' },
+  { name: 'Ryan B. Estilomo, B.A., M.A.T., Ph.D.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/logo-president-university.png' },
+  { name: 'Diki Arisandi, S.Kom., M.Kom.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/logo-president-university.png' },
+  { name: 'Hanif Fajri, S.Kom., M.Kom.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/logo-president-university.png' },
   { name: 'Abdul Ghofir', role: lang === 'id' ? 'Dosen Informatika' : 'Informatics Lecturer', image: '/logo-president-university.png' },
   { name: 'Andika Candra Jaya', role: lang === 'id' ? 'Dosen Informatika' : 'Informatics Lecturer', image: '/logo-president-university.png' },
   { name: 'Nur Hadisukmana', role: lang === 'id' ? 'Dosen Informatika' : 'Informatics Lecturer', image: '/logo-president-university.png' },
@@ -217,7 +223,6 @@ export const getLecturers = ((lang) => [
   { name: 'Hadi Suprayitno', role: lang === 'id' ? 'Dosen Sistem Informasi' : 'Information Systems Lecturer', image: '/logo-president-university.png' },
   { name: 'Hasanul Fahmi', role: lang === 'id' ? 'Dosen Sistem Informasi' : 'Information Systems Lecturer', image: '/logo-president-university.png' },
   { name: 'Rikip Ginanjar', role: lang === 'id' ? 'Dosen Sistem Informasi' : 'Information Systems Lecturer', image: '/logo-president-university.png' },
-  { name: 'Doni, S.Kom., M.Kom.', role: lang === 'id' ? 'Dosen Sistem Informasi' : 'Information Systems Lecturer', image: '/logo-president-university.png' },
   { name: 'Hanny Handayani Sucinta, S.Kom., M.Kom.', role: lang === 'id' ? 'Dosen Sistem Informasi' : 'Information Systems Lecturer', image: '/images/hanny-handayani.jpg' },
 ])
 
