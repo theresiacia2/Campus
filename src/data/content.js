@@ -218,7 +218,7 @@ export const getLecturers = ((lang) => [
   { name: 'Hasanul Fahmi', role: lang === 'id' ? 'Dosen Sistem Informasi' : 'Information Systems Lecturer', image: '/logo-president-university.png' },
   { name: 'Rikip Ginanjar', role: lang === 'id' ? 'Dosen Sistem Informasi' : 'Information Systems Lecturer', image: '/logo-president-university.png' },
   { name: 'Doni, S.Kom., M.Kom.', role: lang === 'id' ? 'Dosen Sistem Informasi' : 'Information Systems Lecturer', image: '/logo-president-university.png' },
-  { name: 'Hanny Handayani Sucinta, S.Kom., M.Kom.', role: lang === 'id' ? 'Dosen Sistem Informasi' : 'Information Systems Lecturer', image: '/logo-president-university.png' },
+  { name: 'Hanny Handayani Sucinta, S.Kom., M.Kom.', role: lang === 'id' ? 'Dosen Sistem Informasi' : 'Information Systems Lecturer', image: '/images/hanny-handayani.jpg' },
 ])
 
 export const getFacilities = ((lang) => [
