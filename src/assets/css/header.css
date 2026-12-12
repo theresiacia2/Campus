@@ -1,0 +1,357 @@
+
+/* ======================================
+   PRESIDENT UNIVERSITY
+   HEADER DESIGN
+====================================== */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  isolation: isolate;
+  width: 100%;
+}
+
+.topbar {
+  min-height: 42px;
+  background: #10233d;
+  color: #ffffff;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+}
+
+.topbar-inner {
+  min-height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.topbar-note {
+  font-size: 11px;
+  color: #d4deeb;
+  letter-spacing: 0;
+}
+
+.language-switch {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.language-switch button {
+  width: 40px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #ffffff55;
+  border-radius: 9px;
+  background: transparent;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.language-switch button.active {
+  background: #ffffff;
+  border-color: #ffffff;
+}
+
+.language-switch button:hover {
+  background: #ffffff25;
+}
+
+.flag {
+  font-size: 20px;
+  line-height: 1;
+}
+
+/* MAIN HEADER */
+
+.main-header {
+  position: relative;
+  top: auto;
+  z-index: 1;
+  height: 82px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e9ef;
+  box-shadow: 0 4px 18px rgba(16, 35, 61, 0.05);
+}
+
+.header-inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+/* BRAND */
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 13px;
+  flex-shrink: 0;
+  text-decoration: none;
+  color: #10233d;
+}
+
+.brand-emblem {
+  width: 47px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brand-emblem img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.brand-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.brand-copy strong {
+  font-family: 'Manrope', sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.075em;
+}
+
+.brand-copy small {
+  color: #78869a;
+  font-size: 10px;
+  letter-spacing: 0.19em;
+}
+
+/* NAVIGATION */
+
+.main-nav {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.main-nav > a {
+  position: relative;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  color: #34445a;
+  font-family: 'Manrope', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.25s ease;
+}
+
+.main-nav > a:hover,
+.main-nav > a.active {
+  color: #bd1f35;
+}
+
+.main-nav > a::after {
+  position: absolute;
+  content: '';
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 3px;
+  background: #bd1f35;
+  border-radius: 4px;
+  transition: width 0.25s ease;
+}
+
+.main-nav > a.active::after {
+  width: 100%;
+}
+
+/* MOBILE BUTTON */
+
+.menu-toggle {
+  display: none;
+  border: 1px solid #e3e8ef;
+  background: #ffffff;
+  border-radius: 9px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.menu-toggle span {
+  display: block;
+  width: 22px;
+  height: 2px;
+  margin: 4px 0;
+  background: #10233d;
+}
+
+/* TABLET */
+
+@media (max-width: 1100px) {
+  .main-nav {
+    gap: 12px;
+  }
+
+  .main-nav > a {
+    font-size: 10px;
+  }
+
+  .brand-copy strong {
+    font-size: 12px;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 760px) {
+  .main-header {
+    height: 72px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .main-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    height: auto;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 12px 22px 20px;
+    background: #ffffff;
+    border-top: 1px solid #e6eaf0;
+    box-shadow: 0 15px 25px #10233d18;
+  }
+
+  .main-nav.is-open {
+    display: flex;
+  }
+
+  .main-nav > a {
+    height: auto;
+    padding: 14px 0;
+    border-bottom: 1px solid #edf0f4;
+    font-size: 13px;
+  }
+
+  .main-nav > a::after {
+    display: none;
+  }
+
+  .brand-emblem {
+    width: 38px;
+    height: 42px;
+  }
+
+  .brand-copy strong {
+    font-size: 11px;
+  }
+
+  .brand-copy small {
+    font-size: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .topbar {
+    font-size: 9px;
+  }
+
+  .topbar-note {
+    display: none;
+  }
+
+  .topbar-inner {
+    gap: 8px;
+  }
+
+  .language-switch button {
+    width: 34px;
+    height: 30px;
+  }
+
+  .flag {
+    font-size: 18px;
+  }
+}
+
+/* Final header corrections: keep both bars visible and align the active marker. */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+}
+
+.topbar {
+  min-height: 42px;
+}
+
+.topbar-inner {
+  min-height: 42px;
+}
+
+.main-header {
+  height: 82px;
+}
+
+.main-nav > a {
+  height: 100%;
+  align-self: stretch;
+}
+
+.main-nav > a.active::after {
+  bottom: 0 !important;
+  left: 0;
+  right: 0;
+  width: 100%;
+}
+
+.language-switch button {
+  width: 40px;
+  height: 34px;
+  border-radius: 7px;
+}
+
+.flag {
+  display: block;
+  width: 23px;
+  height: 16px;
+  overflow: hidden;
+  border-radius: 1px;
+  box-shadow: 0 0 0 1px #00000024;
+}
+
+.flag-gb {
+  width: 24px;
+  height: 16px;
+}
+
+@media (max-width: 760px) {
+  .main-header {
+    height: 72px;
+  }
+
+  .main-nav > a.active::after {
+    display: none;
+  }
+}
