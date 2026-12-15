@@ -212,7 +212,7 @@ export const getLecturers = ((lang) => [
   { name: 'Dinarti Tarigan, BBA., MBA.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/logo-president-university.png' },
   { name: 'Ryan B. Estilomo, B.A., M.A.T., Ph.D.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/images/ryan-estilomo.png' },
   { name: 'Shella Eldwina Fitri, S.T., M.Eng.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/images/shella-eldwina-fitri.png' },
-  { name: 'Arif Hardi, S.T., M.Sc.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/logo-president-university.png' },
+  { name: 'Arif Hardi, S.T., M.Sc.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/images/arif-hardi.png' },
   { name: 'Diki Arisandi, S.Kom., M.Kom.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/logo-president-university.png' },
   { name: 'Yenni Herayani, S.Kom., M.Kom.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/logo-president-university.png' },
   { name: 'Hanif Fajri, S.Kom., M.Kom.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/logo-president-university.png' },
