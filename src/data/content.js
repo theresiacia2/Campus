@@ -202,24 +202,22 @@ export const getCampusLeaders = ((lang) => [
   { name: 'Arif Hardi, S.T., M.Sc.', role: lang === 'id' ? 'Ketua Program Studi Informatika & Sistem Informasi' : 'Head of Informatics & Information Systems Study Programs', image: '/images/team-head-it.jpg' },
 ])
 
+
 export const getLecturers = ((lang) => [
-  // Foto selain Shella sengaja memakai logo kampus sebagai tempat foto sementara.
-  // Ganti file gambar saat foto dosen resmi sudah tersedia.
-  { name: 'Abdul Ghofir', role: lang === 'id' ? 'Dosen Informatika' : 'Informatics Lecturer', image: '/logo-president-university.png' },
-  { name: 'Andika Candra Jaya', role: lang === 'id' ? 'Dosen Informatika' : 'Informatics Lecturer', image: '/logo-president-university.png' },
-  { name: 'Nur Hadisukmana', role: lang === 'id' ? 'Dosen Informatika' : 'Informatics Lecturer', image: '/logo-president-university.png' },
-  { name: 'Prof. Dr. Muljono', role: lang === 'id' ? 'Dosen Informatika' : 'Informatics Lecturer', image: '/logo-president-university.png' },
-  { name: 'Williem', role: lang === 'id' ? 'Dosen Informatika' : 'Informatics Lecturer', image: '/logo-president-university.png' },
-  { name: 'Shella Eldwina Fitri, S.T., M.Eng.', role: lang === 'id' ? 'Dosen Informatika' : 'Informatics Lecturer', image: 'https://pekanbaru.president.ac.id/upload/en/our_lecturer/dosen%20shella.jpg' },
-  { name: 'Gilang Gumelar, M.Kom.', role: lang === 'id' ? 'Dosen Informatika' : 'Informatics Lecturer', image: '/logo-president-university.png' },
-  { name: 'Yenni Herayani, S.Kom., M.Kom.', role: lang === 'id' ? 'Dosen Sistem Informasi' : 'Information Systems Lecturer', image: '/logo-president-university.png' },
-  { name: 'Genta Sahuri', role: lang === 'id' ? 'Dosen Sistem Informasi' : 'Information Systems Lecturer', image: '/logo-president-university.png' },
-  { name: 'Hadi Suprayitno', role: lang === 'id' ? 'Dosen Sistem Informasi' : 'Information Systems Lecturer', image: '/logo-president-university.png' },
-  { name: 'Hasanul Fahmi', role: lang === 'id' ? 'Dosen Sistem Informasi' : 'Information Systems Lecturer', image: '/logo-president-university.png' },
-  { name: 'Rikip Ginanjar', role: lang === 'id' ? 'Dosen Sistem Informasi' : 'Information Systems Lecturer', image: '/logo-president-university.png' },
-  { name: 'Doni, S.Kom., M.Kom.', role: lang === 'id' ? 'Dosen Sistem Informasi' : 'Information Systems Lecturer', image: '/logo-president-university.png' },
-  { name: 'Hanny Handayani Sucinta, S.Kom., M.Kom.', role: lang === 'id' ? 'Dosen Sistem Informasi' : 'Information Systems Lecturer', image: '/logo-president-university.png' },
+  { name: 'Jumerly Ariati, S.Pd., M.Pd.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/logo-president-university.png' },
+  { name: 'Gilang Gumelar, S.Kom., M.Kom.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/logo-president-university.png' },
+  { name: 'Hanny Handayani, S.Kom., M.Kom.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/images/hanny-handayani.png' },
+  { name: 'Rizky Yurdan, S.Kom., M.Kom.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/images/rizky-yurdan.png' },
+  { name: 'Tasnim Bilal, S.Si., M.Sc.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/logo-president-university.png' },
+  { name: 'Dinarti Tarigan, BBA., MBA.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/logo-president-university.png' },
+  { name: 'Ryan B. Estilomo, B.A., M.A.T., Ph.D.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/images/ryan-estilomo.png' },
+  { name: 'Shella Eldwina Fitri, S.T., M.Eng.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: 'https://pekanbaru.president.ac.id/upload/en/our_lecturer/dosen%20shella.jpg' },
+  { name: 'Arif Hardi, S.T., M.Sc.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/logo-president-university.png' },
+  { name: 'Diki Arisandi, S.Kom., M.Kom.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/logo-president-university.png' },
+  { name: 'Yenni Herayani, S.Kom., M.Kom.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/logo-president-university.png' },
+  { name: 'Hanif Fajri, S.Kom., M.Kom.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/logo-president-university.png' },
 ])
+
 
 export const getFacilities = ((lang) => [
   { name: 'Lobby & Reception', detail: lang === 'id' ? 'Area penerimaan dan informasi kampus.' : 'Campus reception and information area.', image: '/images/facility-lobby&reception.jpg' },
