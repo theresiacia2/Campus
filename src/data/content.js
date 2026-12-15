@@ -211,7 +211,7 @@ export const getLecturers = ((lang) => [
   { name: 'Tasnim Bilal, S.Si., M.Sc.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/logo-president-university.png' },
   { name: 'Dinarti Tarigan, BBA., MBA.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/logo-president-university.png' },
   { name: 'Ryan B. Estilomo, B.A., M.A.T., Ph.D.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/images/ryan-estilomo.png' },
-  { name: 'Shella Eldwina Fitri, S.T., M.Eng.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: 'https://pekanbaru.president.ac.id/upload/en/our_lecturer/dosen%20shella.jpg' },
+  { name: 'Shella Eldwina Fitri, S.T., M.Eng.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/images/shella-eldwina-fitri.png' },
   { name: 'Arif Hardi, S.T., M.Sc.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/logo-president-university.png' },
   { name: 'Diki Arisandi, S.Kom., M.Kom.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/logo-president-university.png' },
   { name: 'Yenni Herayani, S.Kom., M.Kom.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/logo-president-university.png' },
