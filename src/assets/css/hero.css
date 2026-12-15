@@ -76,7 +76,7 @@
   align-items: center;
   gap: 12px;
   margin-bottom: 24px;
-  color: #f0a0aa;
+  color: #e8102a;
   font-family: 'Manrope', sans-serif;
   font-size: 12px;
   font-weight: 800;
@@ -87,7 +87,7 @@
 .hero-kicker span {
   width: 34px;
   height: 2px;
-  background: #e78b98;
+  background: #e8102a;
 }
 
 /* TITLE */
@@ -104,7 +104,7 @@
 }
 
 .hero h1 em {
-  color: #efa0aa;
+  color: #e8102a;
   font-family: 'Playfair Display', serif;
   font-weight: 500;
   letter-spacing: -0.035em;
@@ -197,7 +197,7 @@
   height: 8px;
   margin-right: 11px;
   border-radius: 50%;
-  background: #e67d87;
+  background: #e8102a;
 }
 
 /* SLIDE CONTROLS */
@@ -599,4 +599,22 @@
   .hero-video-caption {
     font-size: 11px;
   }
+}
+/* PRESIDENT UNIVERSITY BRAND COLORS */
+
+.hero-video .hero-video-copy h1 .hero-brand-name {
+  font-family: 'Manrope', sans-serif !important;
+  font-style: normal !important;
+  font-weight: 800 !important;
+  letter-spacing: -.055em !important;
+  white-space: nowrap;
+}
+
+.hero-video .hero-video-copy h1 .brand-president {
+  color: #B51F32 !important;
+}
+
+.hero-video .hero-video-copy h1 .brand-university {
+  color: #3e95f3 !important;
+  margin-left: 0.12em;
 }

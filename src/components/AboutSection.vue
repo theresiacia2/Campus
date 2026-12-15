@@ -12,10 +12,16 @@ defineProps({
         <div class="aini-about-heading">
           <span class="eyebrow">{{ copy.aboutEyebrow }}</span>
 
-          <h2>
-            {{ copy.aboutTitle }}<br />
-            <em>{{ copy.aboutEm }}</em>
-          </h2>
+          <h2 class="aini-about-title">
+  {{ copy.aboutTitle }}
+
+  <span class="aini-about-brand">
+    <span class="brand-president">President</span>
+    <span class="brand-university">University</span>
+  </span>
+
+  <span class="aini-about-campus">Pekanbaru</span>
+</h2>
 
           <span class="aini-about-rule" aria-hidden="true"></span>
         </div>

@@ -14,9 +14,12 @@ defineProps({
         </span>
 
         <h1>
-          {{ copy.videoTitle }}<br />
-          <em>{{ copy.videoEm }}</em>
-        </h1>
+  {{ copy.videoTitle }}<br />
+  <em class="hero-brand-name">
+    <span class="brand-president">President</span>
+    <span class="brand-university">University</span>
+  </em>
+</h1>
 
         <p>{{ copy.videoDesc }}</p>
 
