@@ -204,7 +204,7 @@ export const getCampusLeaders = ((lang) => [
 
 
 export const getLecturers = ((lang) => [
-  { name: 'Jumerly Ariati, S.Pd., M.Pd.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/logo-president-university.png' },
+  { name: 'Jumerly Ariati, S.Pd., M.Pd.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/images/jumerly-ariati.png' },
   { name: 'Gilang Gumelar, S.Kom., M.Kom.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/logo-president-university.png' },
   { name: 'Hanny Handayani, S.Kom., M.Kom.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/images/hanny-handayani.png' },
   { name: 'Rizky Yurdan, S.Kom., M.Kom.', role: lang === 'id' ? 'Dosen' : 'Lecturer', image: '/images/rizky-yurdan.png' },
