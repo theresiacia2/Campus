@@ -355,3 +355,121 @@
     display: none;
   }
 }
+
+
+/* ======================================
+   FINAL HEADER REVISION - DEVELOPER 3
+====================================== */
+
+/* TOPBAR DAN MAIN HEADER SAMA WARNA */
+.topbar,
+.main-header {
+  background-color: #0D1C24 !important;
+}
+
+/* TOPBAR TEXT */
+.topbar {
+  color: #ffffff;
+  font-size: 12px;
+}
+
+.topbar-campus-name {
+  font-size: 12px;
+}
+
+.topbar-note {
+  color: #ffffff;
+  font-size: 12px;
+}
+
+/* BRAND - LOGO TIDAK DIUBAH */
+.site-header .brand {
+  color: #ffffff;
+}
+
+.site-header .brand-copy strong {
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.site-header .brand-copy small {
+  color: #cbd5e1;
+  font-size: 11px;
+}
+
+/* NAVIGATION */
+.site-header .main-nav > a {
+  color: #e8edf4;
+  font-size: 13px;
+  height: auto;
+  align-self: center;
+  padding: 7px 0 6px;
+}
+
+.site-header .main-nav > a:hover,
+.site-header .main-nav > a.active {
+  color: #bd1f35;
+}
+
+/* ACTIVE MENU LINE */
+.site-header .main-nav > a::after {
+  bottom: 0;
+  height: 3px;
+  background: #bd1f35;
+}
+
+.site-header .main-nav > a.active::after {
+  width: 100%;
+}
+
+/* TABLET */
+@media (max-width: 1100px) {
+  .site-header .main-nav {
+    gap: 12px;
+  }
+
+  .site-header .main-nav > a {
+    font-size: 11px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 760px) {
+  .site-header .main-nav {
+    background: #0D1C24;
+    border-top: 1px solid #263945;
+  }
+
+  .site-header .main-nav > a {
+    color: #e8edf4;
+    font-size: 13px;
+    height: auto;
+    align-self: stretch;
+    padding: 14px 4px;
+    border-bottom: 1px solid #263945;
+  }
+
+  .site-header .main-nav > a::after {
+    display: none;
+  }
+
+  .menu-toggle {
+    background: #0D1C24;
+    border-color: #44515c;
+  }
+
+  .menu-toggle span {
+    background: #ffffff;
+  }
+}
+
+/* SMALL MOBILE */
+@media (max-width: 480px) {
+  .topbar-campus-name {
+    font-size: 10px;
+  }
+
+  .topbar-note {
+    font-size: 11px;
+  }
+}
