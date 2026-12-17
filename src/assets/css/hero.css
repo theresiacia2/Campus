@@ -441,8 +441,8 @@
 .hero-video-copy h1 {
   max-width: 620px;
   margin: 0;
-  color: #fff;
-  font: 800 clamp(42px, 4.4vw, 66px) / 1.08 'Manrope', sans-serif;
+  color: #FFFFFF;
+  font: 800 clamp(42px, 4.4vw, 66px) / 1.12 'Manrope', sans-serif;
   letter-spacing: -0.055em;
 }
 
@@ -617,4 +617,127 @@
 .hero-video .hero-video-copy h1 .brand-university {
   color: #3e95f3 !important;
   margin-left: 0.12em;
+}
+
+
+/* =========================================
+   DEVELOPER 3 - HERO SECTION FINAL STYLE
+========================================= */
+
+/* HERO BACKGROUND */
+
+.hero.hero-video {
+  background:
+    linear-gradient(
+      118deg,
+      #10243D 0%,
+      #142F4D 58%,
+      #10243D 100%
+    );
+}
+
+/* MAIN HEADING */
+
+.hero-video .hero-video-copy h1 {
+  color: #FFFFFF;
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(42px, 4.4vw, 66px);
+  font-weight: 800;
+  font-style: normal;
+  line-height: 1.12;
+}
+
+/* PRESIDENT UNIVERSITY BRAND */
+
+.hero-video .hero-video-copy h1 .hero-brand-name {
+  font-family: 'Manrope', sans-serif !important;
+  font-style: normal !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.055em !important;
+}
+
+/* PRESIDENT - RED */
+
+.hero-video .hero-video-copy h1 .brand-president {
+  color: #BD1F35 !important;
+}
+
+/* UNIVERSITY - WHITE */
+
+.hero-video .hero-video-copy h1 .brand-university {
+  color: #FFFFFF !important;
+  margin-left: 0.12em;
+}
+
+/* HERO LABEL */
+
+.hero-video-copy .hero-kicker {
+  color: #BD1F35;
+  font-family: 'Manrope', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.hero-video-copy .hero-kicker i {
+  background: #BD1F35;
+}
+
+/* DESCRIPTION */
+
+.hero-video-copy > p {
+  color: #E5EAF0;
+  font-family: 'Manrope', sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* VIDEO LABEL */
+
+.hero-video-label {
+  color: #BD1F35;
+  font-family: 'Manrope', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.hero-video-label span:last-child {
+  color: #E5EAF0;
+}
+
+/* VIDEO CAPTION */
+
+.hero-video-caption {
+  color: #D5DDE7;
+  font-family: 'Manrope', sans-serif;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* BUTTONS */
+
+.hero-video-copy .hero-actions .button {
+  font-family: 'Manrope', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* MOBILE */
+
+@media (max-width: 680px) {
+  .hero-video-copy h1 {
+  font-size: clamp(38px, 10vw, 50px);
+}
+
+.hero-video-copy > p {
+  font-size: 15px;
+}
+
+.hero-video-label {
+  font-size: 11px;
+}
+
+.hero-video-caption {
+  font-size: 13px;
 }
