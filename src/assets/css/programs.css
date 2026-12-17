@@ -197,3 +197,39 @@
     font-size: 14px;
   }
 }
+
+/* =====================================================
+   AINI TYPOGRAPHY CONSISTENCY
+   Scoped only to Programs Page.
+===================================================== */
+.aini-programs-section,
+.aini-programs-section * {
+  font-family: 'Manrope', sans-serif;
+  font-style: normal;
+}
+
+.aini-programs-section .aini-programs-heading h2 em {
+  font-weight: 800;
+}
+
+.aini-programs-section .aini-programs-heading > p,
+.aini-programs-section .aini-program-content p {
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.aini-programs-section .aini-program-category {
+  font-size: 12px;
+}
+
+.aini-programs-section .aini-program-link {
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .aini-programs-section .aini-programs-heading > p,
+  .aini-programs-section .aini-program-content p {
+    font-size: 15px;
+    line-height: 1.75;
+  }
+}

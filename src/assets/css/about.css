@@ -476,3 +476,38 @@
     white-space: normal;
   }
 }
+/* =====================================================
+   AINI TYPOGRAPHY CONSISTENCY
+   Scoped only to About and Vision & Mission.
+===================================================== */
+.aini-about-section,
+.aini-about-section * {
+  font-family: 'Manrope', sans-serif;
+  font-style: normal;
+}
+
+.aini-about-section .aini-about-heading h2 em,
+.aini-about-section .aini-vision-content h3 em {
+  font-weight: 800;
+}
+
+.aini-about-section .aini-about-description,
+.aini-about-section .aini-vision-content > p,
+.aini-about-section .aini-mission-list li {
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.aini-about-section .aini-about-link,
+.aini-about-section .aini-vision-link {
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .aini-about-section .aini-about-description,
+  .aini-about-section .aini-vision-content > p,
+  .aini-about-section .aini-mission-list li {
+    font-size: 15px;
+    line-height: 1.75;
+  }
+}

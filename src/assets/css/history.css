@@ -1213,3 +1213,57 @@
     transition: none !important;
   }
 }
+
+/* =====================================================
+   AINI TYPOGRAPHY CONSISTENCY
+   Scoped only to History and Student Organization.
+===================================================== */
+.aini-history-section,
+.aini-history-section * {
+  font-family: 'Manrope', sans-serif;
+  font-style: normal;
+}
+
+.aini-history-section .aini-history-summary,
+.aini-history-section .aini-history-chronology-heading p,
+.aini-history-section .aini-history-story-body p,
+.aini-history-section .aini-org-heading > p {
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.aini-history-section .aini-campus-photo figcaption span,
+.aini-history-section .aini-history-chronology-heading > div:first-child > span,
+.aini-history-section .aini-history-story-media figcaption,
+.aini-history-section .aini-history-document-label,
+.aini-history-section .aini-history-document-media small,
+.aini-history-section .aini-history-story-eyebrow,
+.aini-history-section .aini-history-story-body small,
+.aini-history-section .aini-history-story-body a,
+.aini-history-section .aini-org-content a {
+  font-size: 12px;
+}
+
+.aini-history-section .aini-org-content > span {
+  font-size: 12px;
+}
+
+.aini-history-section .aini-org-content p {
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.aini-history-section .aini-org-note {
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .aini-history-section .aini-history-summary,
+  .aini-history-section .aini-history-chronology-heading p,
+  .aini-history-section .aini-history-story-body p,
+  .aini-history-section .aini-org-heading > p,
+  .aini-history-section .aini-org-content p {
+    font-size: 14px;
+    line-height: 1.75;
+  }
+}
