@@ -11,6 +11,7 @@ import ProgramsSection from './components/ProgramsSection.vue'
 import LeadershipSection from './components/LeadershipSection.vue'
 import FacilitiesSection from './components/FacilitiesSection.vue'
 import AdmissionSection from './components/AdmissionSection.vue'
+import TuitionSection from './components/TuitionSection.vue'
 import NewsSection from './components/NewsSection.vue'
 import ContactSection from './components/ContactSection.vue'
 import SiteFooter from './components/SiteFooter.vue'
@@ -87,6 +88,7 @@ onUnmounted(() => {
       <LeadershipSection :lang="lang" :copy="copy" />
       <FacilitiesSection :lang="lang" :copy="copy" />
       <AdmissionSection :lang="lang" :copy="copy" />
+      <TuitionSection :lang="lang" :copy="copy" />
       <NewsSection :lang="lang" :copy="copy" />
       <ContactSection :lang="lang" :copy="copy" />
     </main>
