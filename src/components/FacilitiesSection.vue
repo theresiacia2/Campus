@@ -1,4 +1,3 @@
-
 <script setup>
 import { computed } from 'vue'
 import { getFacilities } from '../data/content'
@@ -229,17 +228,39 @@ const facilities = computed(() => getFacilities(props.lang))
     font-size: 42px;
   }
 
+  .facilities-section .facility-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .facilities-section .facility-card {
+    min-width: 0;
+  }
+
   .facilities-section .facility-caption {
-    padding: 16px;
+    padding: 12px;
+  }
+
+  .facilities-section .facility-caption > div {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+
+  .facilities-section .facility-caption > div > span {
+    font-size: 16px;
   }
 
   .facilities-section .facility-caption h3 {
-    font-size: 20px;
+    font-size: 15px;
+    line-height: 1.4;
+    white-space: normal;
+    overflow-wrap: anywhere;
   }
 
   .facilities-section .facility-caption p {
-    font-size: 16px;
+    font-size: 14px;
+    line-height: 1.6;
   }
 }
-
 </style>
