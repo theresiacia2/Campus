@@ -39,6 +39,7 @@ defineProps({
 /* Footer brand name */
 .footer-tech .brand-copy strong {
   font-size: 14px;
+  color: #FFFFFF !important;
 }
 
 .footer-tech .brand-copy small {
